@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**ouardaq/ouardaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ouarda**, a Software Engineer.
 
-Here are some ideas to get you started:
+I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, where I build seamless integrations between different systems using Celigo.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+I'm fascinated by the intersection of **technology and problem-solving**. When I'm not debugging integrations, you'll find me:
+- 🎮 Gaming (current obsession: League of Legends 🫡)
+- 🌍 Learning languages (both human and programming)
+- 🔬 Following breakthroughs in science and tech
+- 🛠️ Building side projects that combine code + creativity
+
+
+**Current focus:** 🚀
+- Building portfolio site with React.JS
+- Learning Phaser for 2D game developement
+- Exploring new tech 💻
+
+**Let's connect!**
+
+[![LINKEDIN](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ouardaqerrouech/)
+[![EMAIL](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ouardahrn@gmail.com)
+
+<!-- [![PORTFOLIO](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=About.me&logoColor=white)](your-portfolio-url) -->
+
+
+
