@@ -21,9 +21,7 @@ I'm fascinated by the intersection of **technology and problem-solving**. When I
 
 [![LINKEDIN](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ouardaqerrouech/)
 [![EMAIL](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ouardahrn@gmail.com)
-
-[![PORTFOLIO](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=About.me&logoColor=white)](https://ouarda-q.vercel.app/
-)
+[![PORTFOLIO](https://img.shields.io/badge/Portfolio-282A2E?style=for-the-badge&logoColor=FF8800)](https://ouarda-q.vercel.app/)
 
 
 
