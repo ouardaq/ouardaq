@@ -1,4 +1,4 @@
-# Hi there! 👋
+# Hi there! 
 
 I'm **Ouarda**, a Software Engineer.
 
@@ -6,15 +6,15 @@ I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, w
 
 
 When I'm not debugging integrations, you'll find me:
-- 🎮 Gaming (current obsession: League of Legends )
-- 🌍 Learning languages (both human and programming)
-- 🛠️ Building side projects that combine code + creativity
+- Gaming (current obsession: League of Legends )
+- Learning languages (both human and programming)
+- Building side projects that combine code + creativity
 
 
-**Current focus:** 🚀
+**Current focus:** 
 - Building Full stack ecomm website for my donuts 
 - Learning AI
-- Exploring new tech 💻
+- Exploring new tech 
 
 **Let's connect!**
 
