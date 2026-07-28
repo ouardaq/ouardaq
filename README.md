@@ -2,19 +2,18 @@
 
 I'm **Ouarda**, a Software Engineer.
 
-I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, where I build seamless integrations between different systems using Celigo.  
+I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, where I build integrations between different systems using Celigo.  
 
 
-I'm fascinated by the intersection of **technology and problem-solving**. When I'm not debugging integrations, you'll find me:
-- 🎮 Gaming (current obsession: League of Legends 🫡)
+When I'm not debugging integrations, you'll find me:
+- 🎮 Gaming (current obsession: League of Legends )
 - 🌍 Learning languages (both human and programming)
-- 🔬 Following breakthroughs in science and tech
 - 🛠️ Building side projects that combine code + creativity
 
 
 **Current focus:** 🚀
-- Building portfolio site with React.JS
-- Learning Phaser for 2D game developement
+- Building Full stack ecomm website for my donuts 
+- Learning AI
 - Exploring new tech 💻
 
 **Let's connect!**
