@@ -2,7 +2,7 @@
 
 I'm **Ouarda**, a Software Engineer.
 
-I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, where I build integrations.
+I currently work as an Integration Developer at **[@Lysi](https://lysi.co/)**, where I build integrations or mostly fix them.
 
 
 When I'm not debugging integrations, you'll find me:
@@ -12,7 +12,7 @@ When I'm not debugging integrations, you'll find me:
 
 
 **Current focus:** 
-- Building Full stack ecomm website for my donuts 
+- Building Full stack ecomm website for my donuts and a fitness tracker for my health journey 
 - Learning AI
 - Exploring new tech 
 
